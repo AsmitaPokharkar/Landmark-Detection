@@ -1,6 +1,5 @@
 # Landmark-Detection 
 
-```
 A deep learning (ml) pipeline for large‑scale landmark recognition, built on a subset of the **Google Landmark Dataset** (GLDv2).  
 
 > ⚠️ **Note**: The code is intended for use in a Google Colab environment with the dataset stored at `/content/images_000`.  
@@ -32,10 +31,8 @@ A subset is created by keeping only image IDs starting with `'00'`, `'b1'`, or `
 
 ##  Repository Structure :
 ```
-.
 ├── Landmark_Detection_1stop.ipynb   # Main notebook
 ├── README.md                        # This file
-└── (optional) requirements.txt      # Not provided – see below
 ```
 
 ### Dependencies :
@@ -58,5 +55,3 @@ pip install numpy pandas opencv-python matplotlib scikit-learn tensorflow pillow
 1. Download the notebook and place it in a Google Colab environment.
 2. Upload a subset of the Google Landmark Dataset to `/content/images_000` with the correct nested folder structure.
 3. Run all cells sequentially.
-
-> If you want to train on a different dataset, adjust the `base_path` variable and the image loading logic in `get_image_from_number()`.
